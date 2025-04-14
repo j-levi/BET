@@ -32,7 +32,7 @@ In this lab, I learned how to integrate a full-stack web application using React
 
 Here's a walkthrough of implemented user stories:
 
-<img src='public/preview.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img src='client/public/preview.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 GIF created with Kap
 
